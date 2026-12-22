@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: sqllineage
-  version: "1.5.9"
+  version: "1.5.10"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/sqllineage-${{ version }}.tar.gz
-  sha256: f4b9eb0d7e2de52d3d35b4452f39f00bde1cf45d5b3bd4086e4bfe38432aa5f1
+  sha256: 43fbb810a1b2f9056f653a01f5a0ffe334bbaba9e749a3965f919e1ce209987f
 
 build:
   number: 0
